@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-11-28 16:30",
+  "updated_at_gst": "2026-11-29 00:38",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,7 +14,28 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [],
+    "aljazeera": [
+      {
+        "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+        "published": "Sat, 28 Nov 2026 18:27:22 +0000",
+        "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+      },
+      {
+        "title": "Dozens reported killed in series of Myanmar air attacks",
+        "published": "Sat, 28 Nov 2026 17:29:28 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss"
+      },
+      {
+        "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+        "published": "Sat, 28 Nov 2026 16:43:01 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+      },
+      {
+        "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+        "published": "Sat, 28 Nov 2026 13:12:56 +0000",
+        "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+      }
+    ],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -32,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Drone Strike Kills Palestinian in Gaza",
+        "title": "Iranian Fires and Explosions Reported Near Strait of Hormuz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 17m ago. A Palestinian was killed and two others wounded when an Israeli drone struck a house courtyard near Palestine Stadium in Gaza, amid ongoing ceasefire violations.",
+        "title": ": S3 · Conflict · Strait of Hormuz · 32m ago. Shin reports outgoing Iranian fires and explosions in the vicinity of the Strait of Hormuz, indicating possible military activity in the area.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Airspace Disrupted Over Riyadh, Eastern Region on Missile Threat",
+        "title": "Houthis Strike PLC Positions With Ballistic Missile in Lahej",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
