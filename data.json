@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-11-29 13:33",
+  "updated_at_gst": "2026-11-29 22:21",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-        "published": "Sun, 29 Nov 2026 09:05:49 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss"
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+        "published": "Sun, 29 Nov 2026 18:08:22 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss"
       },
       {
-        "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-        "published": "Sun, 29 Nov 2026 07:13:32 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss"
+        "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+        "published": "Sun, 29 Nov 2026 17:20:51 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Jordan Church Terror Attack Death Toll Rises to 10",
+        "title": ": S3 · Conflict · Ras Isa Port, Yemen · 1h ago. Yemen's Houthis accuse Saudi Arabia of an airstrike on Ras Isa port, north of Hodeidah, after the Saudi-led coalition announced intent and asked civilians to evacuate.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Jordan · 17m ago. Firas Bashar Halsa died from wounds sustained in the Oct. 23 terror attack, raising the toll to 10, per Jordanian authorities.",
+        "title": "Smoke Rises in Southern Saudi Arabia After Houthi Attacks",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Strikes Houthi Targets in Yemen",
+        "title": ": S3 · Conflict · Southern Saudi Arabia · 2h ago. Smoke plumes reported rising from southern Saudi Arabia following attacks by Yemen's Houthis.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
