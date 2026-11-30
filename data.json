@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-11-30 13:10",
+  "updated_at_gst": "2026-12-01 02:44",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,9 +16,9 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "published": "Mon, 30 Nov 2026 03:57:40 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss"
+        "title": "Can Eisenkot break Israel’s political deadlock?",
+        "published": "Mon, 30 Nov 2026 18:30:09 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -38,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Strikes Houthi Targets in Yemen",
+        "title": "Russian Vessel Sinks Off Egypt After Drone Strike",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Mokha, Yemen · 1h ago. The Saudi-led coalition says it destroyed 16 Houthi military targets in Yemen, including a reported strike on the Red Sea port of Mokha near Bab el-Mandeb.",
+        "title": "Iranian Blogger's Death Sentence Confirmed by Supreme Court",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Intercepts Houthi Missiles, Destroys 41 Targets in Yemen",
+        "title": ": S3 · Political · Iran · 3h ago. Sevda Ebrahimi's death sentence for sharing a photo has been upheld by Iran's supreme court, according to rights groups.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
