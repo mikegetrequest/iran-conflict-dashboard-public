@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-11-29 22:21",
+  "updated_at_gst": "2026-11-30 04:32",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,9 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-        "published": "Sun, 29 Nov 2026 18:08:22 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss"
-      },
-      {
-        "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-        "published": "Sun, 29 Nov 2026 17:20:51 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
+        "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+        "published": "Sun, 29 Nov 2026 21:14:23 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Ras Isa Port, Yemen · 1h ago. Yemen's Houthis accuse Saudi Arabia of an airstrike on Ras Isa port, north of Hodeidah, after the Saudi-led coalition announced intent and asked civilians to evacuate.",
+        "title": "Yemen's Ras Isa Port Hit as Houthis, Saudi Coalition Trade Attacks",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Smoke Rises in Southern Saudi Arabia After Houthi Attacks",
+        "title": ": S3 · Conflict · Ras Isa, Yemen · 3m ago. Saudi-led coalition and Houthis trade attacks; Ras Isa port struck. Iran's Araghchi says no progress in indirect US talks.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Southern Saudi Arabia · 2h ago. Smoke plumes reported rising from southern Saudi Arabia following attacks by Yemen's Houthis.",
+        "title": "Iran Launches Two More Anti-Ship Cruise Missiles From Bandar-e-Jask",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
