@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-11-30 04:32",
+  "updated_at_gst": "2026-11-30 13:10",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,9 +16,9 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-        "published": "Sun, 29 Nov 2026 21:14:23 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+        "published": "Mon, 30 Nov 2026 03:57:40 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -38,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Yemen's Ras Isa Port Hit as Houthis, Saudi Coalition Trade Attacks",
+        "title": "Saudi-Led Coalition Strikes Houthi Targets in Yemen",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Ras Isa, Yemen · 3m ago. Saudi-led coalition and Houthis trade attacks; Ras Isa port struck. Iran's Araghchi says no progress in indirect US talks.",
+        "title": ": S3 · Conflict · Mokha, Yemen · 1h ago. The Saudi-led coalition says it destroyed 16 Houthi military targets in Yemen, including a reported strike on the Red Sea port of Mokha near Bab el-Mandeb.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Launches Two More Anti-Ship Cruise Missiles From Bandar-e-Jask",
+        "title": "Saudi-Led Coalition Intercepts Houthi Missiles, Destroys 41 Targets in Yemen",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
