@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-01 15:17",
+  "updated_at_gst": "2026-12-02 13:10",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-        "published": "Tue, 01 Dec 2026 10:55:08 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss"
+        "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+        "published": "Wed, 02 Dec 2026 08:33:54 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
       },
       {
-        "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
-        "published": "Tue, 01 Dec 2026 09:01:08 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss"
+        "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+        "published": "Wed, 02 Dec 2026 06:02:06 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss"
       },
       {
-        "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-        "published": "Tue, 01 Dec 2026 07:53:19 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+        "title": "France strike puts wages and students’ futures in the spotlight",
+        "published": "Wed, 02 Dec 2026 04:28:20 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Attacks Kill Senior Gaza Officials",
+        "title": "Houthi Missile Strike Kills 60 Yemeni Soldiers in Saudi Arabia",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 13m ago. Israeli strikes kill senior Gaza officials; settler violence in the West Bank exposes fissures within the Israeli military.",
+        "title": "Saudi Arabia Strikes Cities Across Yemen, Houthi Media Reports",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Strike Kills Hamas Naval Cell Commander in Rafah",
+        "title": ": S3 · Conflict · Sanaa and Hodeidah, Yemen · 2h ago. Air strikes hit several Houthi-controlled cities including Sanaa and Hodeidah; the Saudi-led coalition has not confirmed the attacks.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
