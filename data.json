@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-02 13:10",
+  "updated_at_gst": "2026-12-03 15:48",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
-        "published": "Wed, 02 Dec 2026 08:33:54 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
+        "title": "Can Iran break the US economic blockade using the regional ECO group?",
+        "published": "Thu, 03 Dec 2026 10:46:53 +0000",
+        "link": "https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss"
       },
       {
-        "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-        "published": "Wed, 02 Dec 2026 06:02:06 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss"
+        "title": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
+        "published": "Thu, 03 Dec 2026 08:29:58 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
       },
       {
-        "title": "France strike puts wages and students’ futures in the spotlight",
-        "published": "Wed, 02 Dec 2026 04:28:20 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss"
+        "title": "Iran says US naval blockade is worse than military conflict",
+        "published": "Thu, 03 Dec 2026 07:52:15 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
+      },
+      {
+        "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+        "published": "Thu, 03 Dec 2026 07:11:32 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Missile Strike Kills 60 Yemeni Soldiers in Saudi Arabia",
+        "title": "IRGC Navy Strikes 'Rogue' Tanker in Strait of Hormuz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Arabia Strikes Cities Across Yemen, Houthi Media Reports",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 29m ago. Air traffic disruption reported over Riyadh following missile/drone launches from Yemen; no early warning alert was issued.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa and Hodeidah, Yemen · 2h ago. Air strikes hit several Houthi-controlled cities including Sanaa and Hodeidah; the Saudi-led coalition has not confirmed the attacks.",
+        "title": "Yemeni Strike Hits Another Tower in Riyadh",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
