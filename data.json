@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-04 11:26",
+  "updated_at_gst": "2026-12-04 20:10",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,23 +14,7 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [
-      {
-        "title": "Israeli settlers want to rid the Holy Land of Christians",
-        "published": "Fri, 04 Dec 2026 06:48:59 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss"
-      },
-      {
-        "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-        "published": "Fri, 04 Dec 2026 05:22:45 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
-      },
-      {
-        "title": "Clashes in Beirut as Hezbollah protests enter third day",
-        "published": "Fri, 04 Dec 2026 00:35:06 +0000",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-      }
-    ],
+    "aljazeera": [],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -48,17 +32,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Hezbollah Fighters Mobilize in Beirut's Dahiyeh After Viral Video",
+        "title": "Settler Attack Sets Church Ablaze in West Bank Town of Taybeh",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Spokesperson Reports Intercepting Cruise Missile Over Riyadh",
+        "title": "Anti-Ship Cruise Missile Launched From Bandar-e-Jask, Iran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 7h ago. Saudi air defenses intercepted a cruise missile over the Riyadh area following launches from Yemen; no debris reported.",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 1h ago. At least one anti-ship cruise missile was launched from Bandar-e-Jask in southern Iran, according to a tracker. The target and impact are not yet reported.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
