@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-03 15:48",
+  "updated_at_gst": "2026-12-04 11:26",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Can Iran break the US economic blockade using the regional ECO group?",
-        "published": "Thu, 03 Dec 2026 10:46:53 +0000",
-        "link": "https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss"
+        "title": "Israeli settlers want to rid the Holy Land of Christians",
+        "published": "Fri, 04 Dec 2026 06:48:59 +0000",
+        "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss"
       },
       {
-        "title": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
-        "published": "Thu, 03 Dec 2026 08:29:58 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+        "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+        "published": "Fri, 04 Dec 2026 05:22:45 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
       },
       {
-        "title": "Iran says US naval blockade is worse than military conflict",
-        "published": "Thu, 03 Dec 2026 07:52:15 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
-      },
-      {
-        "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
-        "published": "Thu, 03 Dec 2026 07:11:32 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+        "title": "Clashes in Beirut as Hezbollah protests enter third day",
+        "published": "Fri, 04 Dec 2026 00:35:06 +0000",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Navy Strikes 'Rogue' Tanker in Strait of Hormuz",
+        "title": "Hezbollah Fighters Mobilize in Beirut's Dahiyeh After Viral Video",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 29m ago. Air traffic disruption reported over Riyadh following missile/drone launches from Yemen; no early warning alert was issued.",
+        "title": "Saudi Spokesperson Reports Intercepting Cruise Missile Over Riyadh",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Yemeni Strike Hits Another Tower in Riyadh",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 7h ago. Saudi air defenses intercepted a cruise missile over the Riyadh area following launches from Yemen; no debris reported.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
