@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-05 08:32",
+  "updated_at_gst": "2026-12-05 17:53",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-        "published": "Sat, 05 Dec 2026 01:21:19 +0000",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+        "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+        "published": "Sat, 05 Dec 2026 12:50:14 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
       },
       {
-        "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-        "published": "Fri, 04 Dec 2026 23:47:16 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss"
+        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+        "published": "Sat, 05 Dec 2026 12:31:31 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
+      },
+      {
+        "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+        "published": "Sat, 05 Dec 2026 11:55:42 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Riyadh Hit for Third Night as US Jet Crashes Near Iran",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 5m ago. Renewed airspace disruption over Riyadh from 12:40 to 13:30 UTC, following an hour of severe disruption due to missile/drone launches from Yemen.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 41m ago. Riyadh faces a third consecutive night of attacks amid Middle East tensions, while a US fighter jet crashes near Iran, raising global concerns.",
+        "title": "Saudi Spokesperson Says Attack Targeted Ansarallah in Yemen",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Ansarallah Ballistic Missile Attack on Riyadh",
+        "title": ": S3 · Conflict · Yemen · 8m ago. The post attributes a “decisive” attack on Ansarallah to a Saudi spokesperson. Its suggestion that Yemeni civilians were targeted is the author's speculation.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
