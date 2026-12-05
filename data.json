@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-05 03:22",
+  "updated_at_gst": "2026-12-05 08:32",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,7 +14,18 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [],
+    "aljazeera": [
+      {
+        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+        "published": "Sat, 05 Dec 2026 01:21:19 +0000",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+      },
+      {
+        "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+        "published": "Fri, 04 Dec 2026 23:47:16 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss"
+      }
+    ],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -32,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Ansarallah Ballistic Missile Attack on Riyadh",
+        "title": "Riyadh Hit for Third Night as US Jet Crashes Near Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 58m ago. At least one explosion was heard in the Saudi capital after an Ansarallah ballistic missile attack, per reports.",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 41m ago. Riyadh faces a third consecutive night of attacks amid Middle East tensions, while a US fighter jet crashes near Iran, raising global concerns.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Launches More Anti-Ship Missiles From Bandar-e-Jask",
+        "title": "Ansarallah Ballistic Missile Attack on Riyadh",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
