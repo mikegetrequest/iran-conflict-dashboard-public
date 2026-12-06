@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-06 01:37",
+  "updated_at_gst": "2026-12-06 06:50",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+        "published": "Sun, 06 Dec 2026 02:28:16 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+      },
+      {
+        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+        "published": "Sat, 05 Dec 2026 23:34:18 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss"
+      },
+      {
+        "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+        "published": "Sat, 05 Dec 2026 22:16:18 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+      },
+      {
         "title": "Iran’s national identity in the face of the US-Israeli War",
         "published": "Sat, 05 Dec 2026 21:11:39 +0000",
         "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
-      },
-      {
-        "title": "Hezbollah supporters block roads in protest over disarmament",
-        "published": "Sat, 05 Dec 2026 20:31:14 +0000",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss"
-      },
-      {
-        "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-        "published": "Sat, 05 Dec 2026 19:56:43 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss"
-      },
-      {
-        "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-        "published": "Sat, 05 Dec 2026 19:17:39 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss"
-      },
-      {
-        "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-        "published": "Sat, 05 Dec 2026 17:15:37 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Two Anti-Ship Missiles Launched From Sirik, Iran",
+        "title": "IRGC Fires Missiles at Ships in Strait of Hormuz; US Strikes Launcher",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sirik, Hormozgan Province, Iran · 46m ago. Two anti-ship cruise missiles were launched from Sirik in Hormozgan Province, southern Iran, with a loud explosion heard at the same time.",
+        "title": "Two Anti-Ship Missiles Launched From Sirik, Iran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IED Hits Israeli Military Vehicle in Qabatiya, West Bank",
+        "title": ": S3 · Conflict · Sirik, Hormozgan Province, Iran · 5h ago. Two anti-ship cruise missiles were launched from Sirik in Hormozgan Province, southern Iran, with a loud explosion heard at the same time.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
