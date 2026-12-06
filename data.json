@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-06 06:50",
+  "updated_at_gst": "2026-12-06 15:02",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-        "published": "Sun, 06 Dec 2026 02:28:16 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+        "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+        "published": "Sun, 06 Dec 2026 10:23:58 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
       },
       {
-        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-        "published": "Sat, 05 Dec 2026 23:34:18 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss"
-      },
-      {
-        "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-        "published": "Sat, 05 Dec 2026 22:16:18 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
-      },
-      {
-        "title": "Iran’s national identity in the face of the US-Israeli War",
-        "published": "Sat, 05 Dec 2026 21:11:39 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
+        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+        "published": "Sun, 06 Dec 2026 06:17:58 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Fires Missiles at Ships in Strait of Hormuz; US Strikes Launcher",
+        "title": "Israeli Airstrike Kills 4 in Gaza City",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Two Anti-Ship Missiles Launched From Sirik, Iran",
+        "title": ": S3 · Conflict · Al-Daraj, Gaza City, Palestine · 4h ago. Nine others wounded in strike on a residential building in Al-Daraj neighborhood of central Gaza City.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sirik, Hormozgan Province, Iran · 5h ago. Two anti-ship cruise missiles were launched from Sirik in Hormozgan Province, southern Iran, with a loud explosion heard at the same time.",
+        "title": "Israel Strikes Hamas Military Chief Nafez Sabih in Gaza",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
