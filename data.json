@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-06 15:02",
+  "updated_at_gst": "2026-12-06 23:24",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-        "published": "Sun, 06 Dec 2026 10:23:58 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
+        "title": "Iran’s ski resort where you can hit the slopes before work",
+        "published": "Sun, 06 Dec 2026 16:40:45 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss"
       },
       {
-        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-        "published": "Sun, 06 Dec 2026 06:17:58 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss"
+        "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+        "published": "Sun, 06 Dec 2026 15:49:09 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Airstrike Kills 4 in Gaza City",
+        "title": "Eisenkot Forms Israeli Government, Set to Replace Netanyahu",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Al-Daraj, Gaza City, Palestine · 4h ago. Nine others wounded in strike on a residential building in Al-Daraj neighborhood of central Gaza City.",
+        "title": ": S3 · Political · Israel · 13m ago. Gadi Eisenkot formally notified President Isaac Herzog he has formed a government, pending a Knesset confidence vote to replace Benjamin Netanyahu as prime minister.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israel Strikes Hamas Military Chief Nafez Sabih in Gaza",
+        "title": "Missiles Launched From Hormozgan Toward Gulf of Oman",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
