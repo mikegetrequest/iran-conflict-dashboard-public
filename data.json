@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-07 05:19",
+  "updated_at_gst": "2026-12-07 14:00",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,34 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "US military launches another boat strike in Caribbean Sea, killing two",
-        "published": "Mon, 07 Dec 2026 00:40:11 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss"
+        "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+        "published": "Mon, 07 Dec 2026 09:36:45 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
       },
       {
-        "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-        "published": "Mon, 07 Dec 2026 00:00:00 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
-      },
-      {
-        "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-        "published": "Sun, 06 Dec 2026 23:36:49 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
-      },
-      {
-        "title": "Qatar PM says Middle East security must come from within the region",
-        "published": "Sun, 06 Dec 2026 22:19:56 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
-      },
-      {
-        "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-        "published": "Sun, 06 Dec 2026 21:14:16 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss"
-      },
-      {
-        "title": "Eisenkot announces new government in Israel",
-        "published": "Sun, 06 Dec 2026 21:05:56 +0000",
-        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss"
+        "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+        "published": "Mon, 07 Dec 2026 07:47:59 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -68,12 +48,12 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthis Strike Riyadh Tower and Saudi Power Plant",
+        "title": "IRGC Fires Six Anti-Ship Missiles at Vessels in Strait of Hormuz",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh and Farasan Island, Saudi Arabia · 2m ago. Iran-backed Houthis hit Al Faisaliah Tower in Riyadh and a power plant on Farasan Island, escalating attacks on Saudi Arabia amid the Iran war.",
+        "title": ": S3 · Conflict · Strait of Hormuz · 1h ago. The IRGC launched at least six anti-ship cruise missiles at violating vessels in the Strait of Hormuz, hitting at least one ship which caught fire.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
