@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-08 12:50",
+  "updated_at_gst": "2026-12-09 00:58",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-        "published": "Tue, 08 Dec 2026 08:00:47 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+        "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+        "published": "Tue, 08 Dec 2026 20:29:18 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
       },
       {
-        "title": "Attacks on water systems are now a common feature of war",
-        "published": "Tue, 08 Dec 2026 06:46:53 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+        "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+        "published": "Tue, 08 Dec 2026 16:31:53 +0000",
+        "link": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,12 +48,12 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Intercepts Houthi Missile Over Riyadh",
+        "title": "Explosion Reported in Bandar-e-Jask, Southern Iran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 11h ago. Coalition spokesman says a Houthi ballistic missile was intercepted above Riyadh; local reports describe explosions and air raid warnings.",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 7m ago. Initial reports of a loud explosion in Bandar-e-Jask, Iran, after several anti-ship cruise missiles were launched from the coastal city throughout the day.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
