@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-09 00:58",
+  "updated_at_gst": "2026-12-09 09:17",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-        "published": "Tue, 08 Dec 2026 20:29:18 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
+        "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+        "published": "Wed, 09 Dec 2026 02:02:32 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss"
       },
       {
-        "title": "How much will Lebanon pay for Hezbollah’s gamble?",
-        "published": "Tue, 08 Dec 2026 16:31:53 +0000",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss"
+        "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+        "published": "Wed, 09 Dec 2026 01:54:20 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss"
+      },
+      {
+        "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+        "published": "Wed, 09 Dec 2026 01:23:42 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
+      },
+      {
+        "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+        "published": "Wed, 09 Dec 2026 00:02:21 +0000",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iranian Missiles Hit Ships in Strait of Hormuz; US Strikes Jask",
+        "title": "Houthis Strike Riyadh's Kingdom Tower, Injuring 13",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosion Reported in Bandar-e-Jask, Southern Iran",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 4h ago. Airspace over Riyadh disrupted again, likely due to drone or cruise missile threats, per OSINT reports.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 7m ago. Initial reports of a loud explosion in Bandar-e-Jask, Iran, after several anti-ship cruise missiles were launched from the coastal city throughout the day.",
+        "title": "Saudi-Led Coalition Intercepts Two Houthi Missiles Over Riyadh",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
