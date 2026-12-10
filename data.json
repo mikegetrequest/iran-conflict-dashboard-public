@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-09 23:10",
+  "updated_at_gst": "2026-12-10 12:24",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-        "published": "Wed, 09 Dec 2026 17:40:01 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss"
+        "title": "When Israeli raids in occupied West Bank homes kill",
+        "published": "Thu, 10 Dec 2026 06:52:41 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss"
       },
       {
-        "title": "Civilians wounded in strikes on eastern DRC",
-        "published": "Wed, 09 Dec 2026 17:18:52 +0000",
-        "link": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss"
+        "title": "Is Lebanon’s political system reaching breaking point?",
+        "published": "Thu, 10 Dec 2026 05:24:44 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
       },
       {
-        "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
-        "published": "Wed, 09 Dec 2026 16:30:45 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss"
+        "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+        "published": "Thu, 10 Dec 2026 05:03:17 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Strikes Houthis After Riyadh Attack",
+        "title": "Israel Shells Four Towns in Southern Lebanon",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa, Taiz, Saada, Yemen · 1h ago. Air strikes reportedly hit Sanaa, Taiz, and Saada as Yemeni government forces intensify attacks on Houthis following a strike on Riyadh.",
+        "title": ": S3 · Conflict · Southern Lebanon, Lebanon · 44m ago. Despite the agreement, Israel continues daily attacks on southern Lebanon, setting homes ablaze and occupying parts of the country.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "ASCMs Launched From Bandar-e-Jask, Southern Iran",
+        "title": "Fighter Jets Active Over Jask After Missile Launches",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
