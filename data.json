@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-11 05:43",
+  "updated_at_gst": "2026-12-11 21:15",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,9 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
-        "published": "Fri, 11 Dec 2026 01:19:48 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
-      },
-      {
-        "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-        "published": "Thu, 10 Dec 2026 21:08:34 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss"
-      },
-      {
-        "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-        "published": "Thu, 10 Dec 2026 20:22:42 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
+        "title": "Israel did not commit genocide alone: Complicity demands consequences",
+        "published": "Fri, 11 Dec 2026 12:53:23 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Strike Hits Clinic in Ta'iz, Yemen",
+        "title": "Fighter Jet Activity Reported Near Bandar-e-Jask After Missile Launches",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 3h ago. Iran's Revolutionary Guard reports a tanker struck a naval mine and caught fire in the Strait of Hormuz, a key oil chokepoint.",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 1h ago. Heavy fighter jet activity heard near Bandar-e-Jask, southern Iran, following several anti-ship cruise missile launches; likely USAF/USN as IRIAF rarely operates there.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iranian Army Says It Downed US Drone Over Qeshm Island",
+        "title": "Houthi Attacks Target Riyadh's Kingdom Tower",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
