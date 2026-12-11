@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-10 12:24",
+  "updated_at_gst": "2026-12-11 05:43",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "When Israeli raids in occupied West Bank homes kill",
-        "published": "Thu, 10 Dec 2026 06:52:41 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss"
+        "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+        "published": "Fri, 11 Dec 2026 01:19:48 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
       },
       {
-        "title": "Is Lebanon’s political system reaching breaking point?",
-        "published": "Thu, 10 Dec 2026 05:24:44 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
+        "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+        "published": "Thu, 10 Dec 2026 21:08:34 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss"
       },
       {
-        "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-        "published": "Thu, 10 Dec 2026 05:03:17 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
+        "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+        "published": "Thu, 10 Dec 2026 20:22:42 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israel Shells Four Towns in Southern Lebanon",
+        "title": "Saudi Strike Hits Clinic in Ta'iz, Yemen",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Southern Lebanon, Lebanon · 44m ago. Despite the agreement, Israel continues daily attacks on southern Lebanon, setting homes ablaze and occupying parts of the country.",
+        "title": ": S3 · Conflict · Strait of Hormuz · 3h ago. Iran's Revolutionary Guard reports a tanker struck a naval mine and caught fire in the Strait of Hormuz, a key oil chokepoint.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Fighter Jets Active Over Jask After Missile Launches",
+        "title": "Iranian Army Says It Downed US Drone Over Qeshm Island",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
