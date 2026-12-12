@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-11 21:15",
+  "updated_at_gst": "2026-12-12 12:52",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,9 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Israel did not commit genocide alone: Complicity demands consequences",
-        "published": "Fri, 11 Dec 2026 12:53:23 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss"
+        "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+        "published": "Sat, 12 Dec 2026 06:59:50 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss"
+      },
+      {
+        "title": "Milwaukee mosque attack: What we know about the victims, suspect",
+        "published": "Sat, 12 Dec 2026 03:41:25 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss"
+      },
+      {
+        "title": "Maryland declares State of Emergency over cyberattacks",
+        "published": "Sat, 12 Dec 2026 03:14:14 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -38,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Fighter Jet Activity Reported Near Bandar-e-Jask After Missile Launches",
+        "title": "Israeli Attacks Kill 4 Palestinians in Gaza Strip",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 1h ago. Heavy fighter jet activity heard near Bandar-e-Jask, southern Iran, following several anti-ship cruise missile launches; likely USAF/USN as IRIAF rarely operates there.",
+        "title": ": S3 · Conflict · Gaza Strip, Palestine · 12m ago. At least 8 others wounded in Israeli attacks across the Gaza Strip, sources tell Anadolu, amid ongoing cease-fire violations.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Attacks Target Riyadh's Kingdom Tower",
+        "title": "IRGC Fires 32 Anti-Ship Missiles at Vessels in Strait of Hormuz",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
