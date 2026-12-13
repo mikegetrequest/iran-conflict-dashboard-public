@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-13 04:41",
+  "updated_at_gst": "2026-12-13 17:57",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,13 +14,7 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [
-      {
-        "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-        "published": "Sun, 13 Dec 2026 00:00:00 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
-      }
-    ],
+    "aljazeera": [],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -38,17 +32,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israel Kills 9 in Gaza; Iran Says Air Defenses Rebuilt",
+        "title": "Iran Says Three Tankers Hit Naval Mines in Strait of Hormuz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 27m ago. Israeli strikes kill 9 in Gaza as Iranian commander claims air defenses rebuilt; US says blockade cut oil exports to China.",
+        "title": "IRGC Launches 20 Anti-Ship Missiles at Vessels in Strait of Hormuz",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Al Hodeidah, Yemen · 45m ago. Initial reports of explosions in Al Hodeidah, Yemen, a port repeatedly targeted by Saudi airstrikes in recent days.",
+        "title": "Israel Kills 9 in Gaza; Iran Says Air Defenses Rebuilt",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
