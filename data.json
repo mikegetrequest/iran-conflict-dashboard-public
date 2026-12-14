@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-14 08:45",
+  "updated_at_gst": "2026-12-15 01:46",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,34 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-        "published": "Mon, 14 Dec 2026 00:05:57 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss"
+        "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+        "published": "Mon, 14 Dec 2026 21:30:34 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
       },
       {
-        "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-        "published": "Mon, 14 Dec 2026 00:00:00 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss"
+        "title": "How do the Houthis keep attacking Saudi Arabia?",
+        "published": "Mon, 14 Dec 2026 21:26:00 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss"
+      },
+      {
+        "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+        "published": "Mon, 14 Dec 2026 20:17:31 +0000",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss"
+      },
+      {
+        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+        "published": "Mon, 14 Dec 2026 18:51:56 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss"
+      },
+      {
+        "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+        "published": "Mon, 14 Dec 2026 18:44:48 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss"
+      },
+      {
+        "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+        "published": "Mon, 14 Dec 2026 17:15:12 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +63,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Claims Strike on US Communications Center at Kuwait Air Base",
+        "title": "Israeli Air Force Strikes Hezbollah Underground Weapons Sites in Bekaa",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Attacks Kill 7 Palestinians in Gaza",
+        "title": "Saudi-Led Coalition Strikes Hudaydah Airport in Yemen",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 2h ago. Israeli military attacks in southern and northern Gaza Strip killed 7 Palestinians, with an eighth victim succumbing to earlier injuries, despite the ongoing ceasefire.",
+        "title": ": S3 · Conflict · Hudaydah, Yemen · 22m ago. Airstrikes hit Hudaydah International Airport in western Yemen, an area controlled by Ansarullah (Houthi) forces.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
