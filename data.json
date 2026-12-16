@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-16 11:32",
+  "updated_at_gst": "2026-12-16 22:29",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-        "published": "Wed, 16 Dec 2026 06:40:21 +0000",
-        "link": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss"
+        "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+        "published": "Wed, 16 Dec 2026 16:15:23 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss"
       },
       {
-        "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-        "published": "Wed, 16 Dec 2026 03:06:25 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+        "title": "Israeli forces raid school, detain students in occupied West Bank",
+        "published": "Wed, 16 Dec 2026 16:07:43 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
       },
       {
-        "title": "Barcelona team bus attacked by Zaragoza fans",
-        "published": "Wed, 16 Dec 2026 02:37:15 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
-      },
-      {
-        "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-        "published": "Wed, 16 Dec 2026 02:07:14 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss"
+        "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+        "published": "Wed, 16 Dec 2026 14:53:16 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · just now. Iranian army says vessel entered a prohibited area east of the strait with positioning systems disabled despite prior warnings.",
+        "title": "Explosion Reported Near Behbahan, Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iranian Navy Reports Oil Tanker Struck in Eastern Strait of Hormuz",
+        "title": ": S3 · Conflict · Behbahan, Iran · 3m ago. A heavy explosion was heard around Behbahan in Khuzestan Province, preceded by a whistling sound, suggesting a possible US munition impact, per local sources.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Tel Aviv and Jerusalem, Israel · 8h ago. Demonstrations in Tel Aviv and Jerusalem turned into 'Arab hunts,' with Jewish extremists attacking Israeli Arabs.",
+        "title": "Quoted Post Reports Israeli Attack on UNIFIL Post in South Lebanon",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
