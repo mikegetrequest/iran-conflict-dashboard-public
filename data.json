@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-16 22:29",
+  "updated_at_gst": "2026-12-17 04:29",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-        "published": "Wed, 16 Dec 2026 16:15:23 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss"
+        "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+        "published": "Wed, 16 Dec 2026 22:32:00 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
       },
       {
-        "title": "Israeli forces raid school, detain students in occupied West Bank",
-        "published": "Wed, 16 Dec 2026 16:07:43 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
+        "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+        "published": "Wed, 16 Dec 2026 21:04:10 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
       },
       {
-        "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-        "published": "Wed, 16 Dec 2026 14:53:16 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+        "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+        "published": "Wed, 16 Dec 2026 20:50:26 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss"
+      },
+      {
+        "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+        "published": "Wed, 16 Dec 2026 20:08:52 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
+      },
+      {
+        "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+        "published": "Wed, 16 Dec 2026 18:53:17 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosion Reported Near Behbahan, Iran",
+        "title": "Loud Explosion Heard in Bandar-e-Jask, Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Behbahan, Iran · 3m ago. A heavy explosion was heard around Behbahan in Khuzestan Province, preceded by a whistling sound, suggesting a possible US munition impact, per local sources.",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 1h ago. A very loud explosion was heard in the coastal city of Bandar-e-Jask, southern Iran, following heavy USAF/USN aerial activity above the city.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Quoted Post Reports Israeli Attack on UNIFIL Post in South Lebanon",
+        "title": "Houthi Projectile Strikes Power Plant in Jazan",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
