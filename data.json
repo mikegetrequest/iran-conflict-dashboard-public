@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-17 04:29",
+  "updated_at_gst": "2026-12-17 10:21",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,33 +14,7 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [
-      {
-        "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-        "published": "Wed, 16 Dec 2026 22:32:00 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
-      },
-      {
-        "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-        "published": "Wed, 16 Dec 2026 21:04:10 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
-      },
-      {
-        "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-        "published": "Wed, 16 Dec 2026 20:50:26 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss"
-      },
-      {
-        "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-        "published": "Wed, 16 Dec 2026 20:08:52 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
-      },
-      {
-        "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-        "published": "Wed, 16 Dec 2026 18:53:17 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss"
-      }
-    ],
+    "aljazeera": [],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -58,17 +32,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Loud Explosion Heard in Bandar-e-Jask, Iran",
+        "title": "Saudi Strike on Saada Detention Center Kills 65",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 1h ago. A very loud explosion was heard in the coastal city of Bandar-e-Jask, southern Iran, following heavy USAF/USN aerial activity above the city.",
+        "title": "Loud Explosion Heard in Bandar-e-Jask, Iran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Projectile Strikes Power Plant in Jazan",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Iran · 7h ago. A very loud explosion was heard in the coastal city of Bandar-e-Jask, southern Iran, following heavy USAF/USN aerial activity above the city.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
