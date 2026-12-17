@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-17 17:33",
+  "updated_at_gst": "2026-12-17 22:43",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-        "published": "Thu, 17 Dec 2026 12:30:24 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss"
+        "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+        "published": "Thu, 17 Dec 2026 17:37:09 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss"
       },
       {
-        "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-        "published": "Thu, 17 Dec 2026 11:44:57 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
+        "title": "US Air Force officer first to be discharged for opposing Iran war",
+        "published": "Thu, 17 Dec 2026 14:47:50 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,7 +53,7 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Political Violence Grips Israel for Another Night",
+        "title": "Iran Hits at Least Eight Oil Tankers in a Day",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
