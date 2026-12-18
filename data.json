@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-18 11:26",
+  "updated_at_gst": "2026-12-18 18:09",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,9 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-        "published": "Fri, 18 Dec 2026 01:28:51 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss"
+        "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+        "published": "Fri, 18 Dec 2026 13:45:57 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss"
+      },
+      {
+        "title": "Israeli forces fire stun grenades at Al Jazeera crew",
+        "published": "Fri, 18 Dec 2026 13:27:16 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss"
+      },
+      {
+        "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+        "published": "Fri, 18 Dec 2026 12:07:17 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss"
+      },
+      {
+        "title": "Iraqi PM arrives in former Kataib Hezbollah stronghold Jurf al-Sakhar",
+        "published": "Fri, 18 Dec 2026 11:31:50 +0000",
+        "link": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss"
+      },
+      {
+        "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+        "published": "Fri, 18 Dec 2026 10:35:35 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -38,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Fires 22 Anti-Ship Missiles at Tankers in Strait of Hormuz",
+        "title": "Explosion Reported on Iran's Larak Island",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthis Report Saudi Strike on Power Station in Al Hudaydah",
+        "title": "Saudi Air Force Strikes Houthi-Held Ras Isa Port in Yemen",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Al Hudaydah province, Yemen · 1h ago. Houthi-run media says the attack targeted an electricity facility in Bajil district. The report does not provide further details on damage or casualties.",
+        "title": "Iran Launches 21 Anti-Ship Missiles Toward Hormuz Shipping",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
