@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-19 21:44",
+  "updated_at_gst": "2026-12-20 00:39",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,34 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-        "published": "Sat, 19 Dec 2026 17:19:35 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+        "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+        "published": "Sat, 19 Dec 2026 20:24:59 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
       },
       {
-        "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-        "published": "Sat, 19 Dec 2026 15:45:05 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+        "published": "Sat, 19 Dec 2026 17:20:20 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
       },
       {
-        "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-        "published": "Sat, 19 Dec 2026 13:41:45 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss"
+        "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+        "published": "Sat, 19 Dec 2026 16:46:55 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
       },
       {
-        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-        "published": "Sat, 19 Dec 2026 13:29:43 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
+        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+        "published": "Sat, 19 Dec 2026 15:11:58 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
       },
       {
-        "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-        "published": "Sat, 19 Dec 2026 13:21:25 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss"
-      },
-      {
-        "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-        "published": "Sat, 19 Dec 2026 12:35:33 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss"
+        "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+        "published": "Sat, 19 Dec 2026 14:07:34 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
