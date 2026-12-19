@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-19 05:45",
+  "updated_at_gst": "2026-12-19 11:07",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,7 +14,18 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [],
+    "aljazeera": [
+      {
+        "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+        "published": "Sat, 19 Dec 2026 04:06:15 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+      },
+      {
+        "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+        "published": "Sat, 19 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss"
+      }
+    ],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -32,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Military Closes Off Nablus in West Bank",
+        "title": "IRGC Launches 130 Anti-Ship Missiles at Tankers in Strait of Hormuz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Airstrikes Hit Houthi Positions in Al Hodeidah",
+        "title": "Yemen's Ansarallah Fires Missiles Toward Jizan and Najran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Al Hodeidah, Yemen · 3h ago. An explosion was heard in Al Hodeidah as the Royal Saudi Air Force conducts airstrikes on Houthi positions in the city.",
+        "title": ": S3 · Conflict · Jizan and Najran Provinces, Saudi Arabia · 50m ago. Ansarallah launched missiles toward Saudi Arabia's Jizan and Najran provinces; a civil defense warning was issued in Najran.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
