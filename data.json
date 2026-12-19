@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-19 02:55",
+  "updated_at_gst": "2026-12-19 05:45",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,28 +14,7 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [
-      {
-        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-        "published": "Fri, 18 Dec 2026 21:34:12 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss"
-      },
-      {
-        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-        "published": "Fri, 18 Dec 2026 20:06:49 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
-      },
-      {
-        "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-        "published": "Fri, 18 Dec 2026 18:46:43 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss"
-      },
-      {
-        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-        "published": "Fri, 18 Dec 2026 18:23:18 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss"
-      }
-    ],
+    "aljazeera": [],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -53,17 +32,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Airstrikes Hit Houthi Positions in Al Hodeidah",
+        "title": "Israeli Military Closes Off Nablus in West Bank",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Al Hodeidah, Yemen · 39m ago. An explosion was heard in Al Hodeidah as the Royal Saudi Air Force conducts airstrikes on Houthi positions in the city.",
+        "title": "Saudi Airstrikes Hit Houthi Positions in Al Hodeidah",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosion Heard in Bandar-e-Jask After Cruise Missile Launch",
+        "title": ": S3 · Conflict · Al Hodeidah, Yemen · 3h ago. An explosion was heard in Al Hodeidah as the Royal Saudi Air Force conducts airstrikes on Houthi positions in the city.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
