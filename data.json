@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-20 12:48",
+  "updated_at_gst": "2026-12-20 18:55",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "US strike on alleged drug boat in Caribbean kills four",
-        "published": "Sun, 20 Dec 2026 04:32:33 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+        "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+        "published": "Sun, 20 Dec 2026 13:05:44 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss"
       },
       {
-        "title": "13 year old Iranian girl invades pitch to hug favourite player",
-        "published": "Sun, 20 Dec 2026 01:41:09 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "published": "Sun, 20 Dec 2026 11:22:57 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S4 · Conflict · Strait of Hormuz · 1h ago. Iran state media reports explosions set four tankers ablaze in the strategic waterway, a major escalation threatening shipping through the chokepoint.",
+        "title": ": S3 · Conflict · Basra Port, Iraq · 1h ago. Initial reports say two oil tankers were targeted by Iranian munitions near Basra Port, Iraq. Details are unconfirmed.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Launches 54 Anti-Ship Missiles at Tankers in Strait of Hormuz",
+        "title": "Two Cars Explode in Tehran, Killing 2 Specialists",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Launches 25 Anti-Ship Missiles at Tankers in Strait of Hormuz",
+        "title": "Saudi Airstrikes Hit Sanaa and Al Hodeidah",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
