@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-20 03:37",
+  "updated_at_gst": "2026-12-20 06:37",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,6 +16,26 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Thousands join Israel’s biggest protest yet against new government",
+        "published": "Sun, 20 Dec 2026 02:13:56 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
+      },
+      {
+        "title": "Jordan to execute three men for deadly church attack, state media say",
+        "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+      },
+      {
+        "title": "Anti-govt protests erupt in Israel",
+        "published": "Sun, 20 Dec 2026 00:04:24 +0000",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+      },
+      {
+        "title": "Iran claims the US is arming dissidents. Is it true?",
+        "published": "Sat, 19 Dec 2026 23:44:32 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+      },
+      {
         "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
         "published": "Sat, 19 Dec 2026 20:56:48 +0000",
         "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
@@ -24,16 +44,6 @@
         "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
         "published": "Sat, 19 Dec 2026 20:24:59 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
-      },
-      {
-        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "published": "Sat, 19 Dec 2026 17:20:20 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
-      },
-      {
-        "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-        "published": "Sat, 19 Dec 2026 16:46:55 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
