@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-20 22:57",
+  "updated_at_gst": "2026-12-21 02:02",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -15,6 +15,11 @@
   "live_api_events": [],
   "headlines": {
     "aljazeera": [
+      {
+        "title": "What will the end of the UN mission in Lebanon mean?",
+        "published": "Sun, 20 Dec 2026 21:16:55 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+      },
       {
         "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
         "published": "Sun, 20 Dec 2026 18:37:44 +0000",
@@ -48,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Ansarallah Claims Strikes on Saudi Ports and Gas Facility",
+        "title": "Saudi Airstrikes Hit Yemen's Port of Mokha",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Drone Strikes Kill Three in Gaza",
+        "title": ": S3 · Conflict · Port of Mokha, Yemen · 28m ago. Initial report of Royal Saudi Air Force strikes on the Port of Mokha in southern Yemen; details pending.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "US Aircraft Monitor Strait of Hormuz After Tanker Strikes",
+        "title": "Iranian Navy Reports Third Oil Tanker Struck in Strait of Hormuz",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
