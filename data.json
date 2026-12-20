@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-20 18:55",
+  "updated_at_gst": "2026-12-20 22:57",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-        "published": "Sun, 20 Dec 2026 13:05:44 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss"
+        "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+        "published": "Sun, 20 Dec 2026 18:37:44 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
       },
       {
-        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-        "published": "Sun, 20 Dec 2026 11:22:57 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss"
+        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+        "published": "Sun, 20 Dec 2026 18:25:29 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+      },
+      {
+        "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+        "published": "Sun, 20 Dec 2026 15:57:23 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Basra Port, Iraq · 1h ago. Initial reports say two oil tankers were targeted by Iranian munitions near Basra Port, Iraq. Details are unconfirmed.",
+        "title": "Ansarallah Claims Strikes on Saudi Ports and Gas Facility",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Two Cars Explode in Tehran, Killing 2 Specialists",
+        "title": "Israeli Drone Strikes Kill Three in Gaza",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi Airstrikes Hit Sanaa and Al Hodeidah",
+        "title": "US Aircraft Monitor Strait of Hormuz After Tanker Strikes",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
