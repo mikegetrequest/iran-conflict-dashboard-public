@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-21 21:00",
+  "updated_at_gst": "2026-12-22 03:41",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-        "published": "Mon, 21 Dec 2026 16:08:03 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss"
+        "title": "Iraq condemns drone strike amid suspicion of assassination",
+        "published": "Mon, 21 Dec 2026 23:38:01 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
       },
       {
-        "title": "At least three killed after Israel shells UNRWA building in Gaza",
-        "published": "Mon, 21 Dec 2026 16:01:21 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss"
-      },
-      {
-        "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-        "published": "Mon, 21 Dec 2026 15:48:12 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
-      },
-      {
-        "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-        "published": "Mon, 21 Dec 2026 12:12:28 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"
-      },
-      {
-        "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-        "published": "Mon, 21 Dec 2026 11:59:08 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss"
+        "title": "Four people killed in drone attack on Iraq highway",
+        "published": "Mon, 21 Dec 2026 21:05:29 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Reported: US Drone Strike Targets Car on Baghdad-Basra Highway, 4 Killed",
+        "title": "Iran Strikes Patriot Battery at Kuwait's Ali Al Salem Airbase",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Baghdad-Basra Highway, Iraq · 1h ago. A US drone airstrike reportedly hit a car on the Baghdad-Basra Highway in southern Iraq, killing 4 and gravely injuring 1. The occupants and cause remain unclear.",
+        "title": ": S3 · Conflict · Beirut, Lebanon · 22m ago. Intense gunfire reported from the vicinity of the Government Palace in Beirut, Lebanon, indicating an active security incident.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Saada, Yemen · 1h ago. Initial reports of Royal Saudi Air Force airstrikes on Saada, Yemen, targeting likely ballistic missile storage and preparation equipment after recent launches from the area.",
+        "title": "Kata'ib Hezbollah Says US Strike Kills 4 Fighters in Southern Iraq",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
