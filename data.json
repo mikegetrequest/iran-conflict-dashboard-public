@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-21 11:27",
+  "updated_at_gst": "2026-12-21 21:00",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,9 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-        "published": "Mon, 21 Dec 2026 00:51:23 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+        "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+        "published": "Mon, 21 Dec 2026 16:08:03 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss"
+      },
+      {
+        "title": "At least three killed after Israel shells UNRWA building in Gaza",
+        "published": "Mon, 21 Dec 2026 16:01:21 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss"
+      },
+      {
+        "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+        "published": "Mon, 21 Dec 2026 15:48:12 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
+      },
+      {
+        "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+        "published": "Mon, 21 Dec 2026 12:12:28 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"
+      },
+      {
+        "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+        "published": "Mon, 21 Dec 2026 11:59:08 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -38,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Ansarallah Strike Hits Main Pier at Jazan Port",
+        "title": "Reported: US Drone Strike Targets Car on Baghdad-Basra Highway, 4 Killed",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Missiles Strike Three Ships in Strait of Hormuz",
+        "title": ": S3 · Conflict · Baghdad-Basra Highway, Iraq · 1h ago. A US drone airstrike reportedly hit a car on the Baghdad-Basra Highway in southern Iraq, killing 4 and gravely injuring 1. The occupants and cause remain unclear.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Hezbollah Chief Vows 'No Limits' as Protester Killed in Beirut",
+        "title": ": S3 · Conflict · Saada, Yemen · 1h ago. Initial reports of Royal Saudi Air Force airstrikes on Saada, Yemen, targeting likely ballistic missile storage and preparation equipment after recent launches from the area.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
