@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-21 05:23",
+  "updated_at_gst": "2026-12-21 11:27",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -19,21 +19,6 @@
         "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
         "published": "Mon, 21 Dec 2026 00:51:23 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
-      },
-      {
-        "title": "What will the end of the UN mission in Lebanon mean?",
-        "published": "Sun, 20 Dec 2026 21:16:55 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
-      },
-      {
-        "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-        "published": "Sun, 20 Dec 2026 18:37:44 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
-      },
-      {
-        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-        "published": "Sun, 20 Dec 2026 18:25:29 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 1h ago. Iranian forces report two more tankers struck mines and caught fire in the Strait of Hormuz amid ongoing US sanctions and tensions.",
+        "title": "Ansarallah Strike Hits Main Pier at Jazan Port",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 1h ago. An early warning alert was issued for Riyadh 10 minutes ago, with planes again on a holding pattern amid reported missiles/drones fired from Yemen.",
+        "title": "IRGC Missiles Strike Three Ships in Strait of Hormuz",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 1h ago. Local sources report an air raid alert in Riyadh, likely in retaliation for Saudi airstrikes on Sanaa, Yemen.",
+        "title": "Hezbollah Chief Vows 'No Limits' as Protester Killed in Beirut",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
