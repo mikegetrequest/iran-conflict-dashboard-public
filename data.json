@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-22 16:14",
+  "updated_at_gst": "2026-12-22 23:29",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-        "published": "Tue, 22 Dec 2026 09:07:35 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss"
+        "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+        "published": "Tue, 22 Dec 2026 17:50:37 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss"
       },
       {
-        "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-        "published": "Tue, 22 Dec 2026 08:14:20 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+        "title": "Israeli attacks kill five Palestinians across Gaza",
+        "published": "Tue, 22 Dec 2026 17:15:14 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
       },
       {
-        "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-        "published": "Tue, 22 Dec 2026 07:02:18 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss"
+        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+        "published": "Tue, 22 Dec 2026 16:35:18 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss"
       },
       {
-        "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-        "published": "Tue, 22 Dec 2026 05:30:27 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "published": "Tue, 22 Dec 2026 13:45:41 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,12 +58,12 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 34m ago. Health Ministry reports 176,709 injured since October 2023; latest strikes add 9 deaths in ongoing Israeli war.",
+        "title": ": S3 · Conflict · Persian Gulf · 42m ago. Qatar Gas Transport Company reports an LNG carrier was struck by an unidentified object while sailing in the Gulf, raising concerns over maritime security in the region.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Strikes Kill at Least 7 in Gaza",
+        "title": "Israeli Air Force Kills Hamas Commander in Deir al-Balah",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
