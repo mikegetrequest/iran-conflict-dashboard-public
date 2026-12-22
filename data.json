@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-22 03:41",
+  "updated_at_gst": "2026-12-22 08:38",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Iraq condemns drone strike amid suspicion of assassination",
-        "published": "Mon, 21 Dec 2026 23:38:01 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
+        "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+        "published": "Tue, 22 Dec 2026 04:15:33 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss"
       },
       {
-        "title": "Four people killed in drone attack on Iraq highway",
-        "published": "Mon, 21 Dec 2026 21:05:29 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
+        "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "published": "Tue, 22 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+      },
+      {
+        "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+        "published": "Mon, 21 Dec 2026 23:35:31 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Strikes Patriot Battery at Kuwait's Ali Al Salem Airbase",
+        "title": "IRGC Strikes Patriot Battery at Kuwait's Ali Al Salem Airbase",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Beirut, Lebanon · 22m ago. Intense gunfire reported from the vicinity of the Government Palace in Beirut, Lebanon, indicating an active security incident.",
+        "title": "Hezbollah Drone Alert in Hanita, Northern Israel",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Kata'ib Hezbollah Says US Strike Kills 4 Fighters in Southern Iraq",
+        "title": ": S3 · Conflict · Hanita, Israel · 47m ago. Interceptor missiles launched in response to a reported Hezbollah drone threat in Hanita, northern Israel. No impact or casualties reported.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
