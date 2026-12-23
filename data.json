@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-23 07:50",
+  "updated_at_gst": "2026-12-23 15:00",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Anti-Eisenkot government protests in Israel",
-        "published": "Wed, 23 Dec 2026 01:48:47 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
+        "title": "Israeli attacks kill at least four people in Gaza",
+        "published": "Wed, 23 Dec 2026 10:39:05 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
       },
       {
-        "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-        "published": "Wed, 23 Dec 2026 01:08:42 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+        "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+        "published": "Wed, 23 Dec 2026 10:26:58 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
       },
       {
-        "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-        "published": "Wed, 23 Dec 2026 00:00:00 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+        "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+        "published": "Wed, 23 Dec 2026 10:06:54 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
       },
       {
-        "title": "Are Hezbollah protests an existential fight?",
-        "published": "Tue, 22 Dec 2026 21:26:19 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
+        "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+        "published": "Wed, 23 Dec 2026 07:55:25 +0000",
+        "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iranian Navy Strikes Third Tanker in Strait of Hormuz",
+        "title": "Israeli Attacks Kill at Least Four in Gaza",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 1h ago. Iranian Navy reports striking a third oil tanker today in the eastern Strait of Hormuz, bringing the day's total to seven (IRGC: 4, Navy: 3).",
+        "title": ": S3 · Conflict · Gaza Strip, Palestine · 7m ago. Hamas accuses the US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa, Yemen · 6h ago. Explosions reported northeast of Sanaa near the airport, likely Saudi strikes on Houthi military infrastructure and missile launch sites. Attribution unconfirmed.",
+        "title": "Israeli Air Force Strikes Hezbollah Site in Bekaa Valley",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
