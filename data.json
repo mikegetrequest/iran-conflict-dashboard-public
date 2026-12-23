@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-23 03:55",
+  "updated_at_gst": "2026-12-23 07:50",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-        "published": "Tue, 22 Dec 2026 21:31:52 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+        "title": "Anti-Eisenkot government protests in Israel",
+        "published": "Wed, 23 Dec 2026 01:48:47 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
       },
       {
-        "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-        "published": "Tue, 22 Dec 2026 21:09:30 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss"
+        "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+        "published": "Wed, 23 Dec 2026 01:08:42 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
       },
       {
-        "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
-        "published": "Tue, 22 Dec 2026 20:01:27 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss"
+        "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+        "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
       },
       {
-        "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-        "published": "Tue, 22 Dec 2026 19:30:41 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss"
+        "title": "Are Hezbollah protests an existential fight?",
+        "published": "Tue, 22 Dec 2026 21:26:19 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa, Yemen · 2h ago. Explosions reported northeast of Sanaa near the airport, likely Saudi strikes on Houthi military infrastructure and missile launch sites. Attribution unconfirmed.",
+        "title": "Iranian Navy Strikes Third Tanker in Strait of Hormuz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 2h ago. Iranian navy says vessels entered a restricted area and were unable to continue after striking naval mines.",
+        "title": ": S3 · Conflict · Strait of Hormuz · 1h ago. Iranian Navy reports striking a third oil tanker today in the eastern Strait of Hormuz, bringing the day's total to seven (IRGC: 4, Navy: 3).",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 4h ago. Active drone/missile threat forces the Saudi defense minister's aircraft into a holding pattern over Riyadh, causing airspace disruptions.",
+        "title": ": S3 · Conflict · Sanaa, Yemen · 6h ago. Explosions reported northeast of Sanaa near the airport, likely Saudi strikes on Houthi military infrastructure and missile launch sites. Attribution unconfirmed.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
