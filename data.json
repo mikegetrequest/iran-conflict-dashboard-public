@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-23 15:00",
+  "updated_at_gst": "2026-12-23 22:00",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Israeli attacks kill at least four people in Gaza",
-        "published": "Wed, 23 Dec 2026 10:39:05 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+        "title": "People in Lebanon adapt to protests and road closures",
+        "published": "Wed, 23 Dec 2026 16:38:11 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss"
       },
       {
-        "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-        "published": "Wed, 23 Dec 2026 10:26:58 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
+        "title": "Iran’s strategy for a wider war and building economic resilience",
+        "published": "Wed, 23 Dec 2026 15:43:05 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss"
       },
       {
-        "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-        "published": "Wed, 23 Dec 2026 10:06:54 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-      },
-      {
-        "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-        "published": "Wed, 23 Dec 2026 07:55:25 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss"
+        "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+        "published": "Wed, 23 Dec 2026 13:47:47 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Attacks Kill at Least Four in Gaza",
+        "title": "Indian Vessel Rescues 13 Crew After Gulf of Oman Attack",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 7m ago. Hamas accuses the US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+        "title": ": S3 · Conflict · Gulf of Oman · 9m ago. Indian ship Desh Mahima rescued 13 crew, including six Indians, from a Panama-flagged bulk carrier attacked in the Gulf of Oman.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Air Force Strikes Hezbollah Site in Bekaa Valley",
+        "title": "Three Oil Tankers Attacked Off Iraq's Basra Port",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
