@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-23 22:00",
+  "updated_at_gst": "2026-12-24 02:37",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "People in Lebanon adapt to protests and road closures",
-        "published": "Wed, 23 Dec 2026 16:38:11 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss"
+        "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
+        "published": "Wed, 23 Dec 2026 20:42:49 +0000",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
       },
       {
-        "title": "Iran’s strategy for a wider war and building economic resilience",
-        "published": "Wed, 23 Dec 2026 15:43:05 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss"
-      },
-      {
-        "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-        "published": "Wed, 23 Dec 2026 13:47:47 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+        "title": "Six killed in South Africa by lightning strike during football match",
+        "published": "Wed, 23 Dec 2026 19:19:48 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Indian Vessel Rescues 13 Crew After Gulf of Oman Attack",
+        "title": "Explosions Reported in Bandar-e-Jask, Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gulf of Oman · 9m ago. Indian ship Desh Mahima rescued 13 crew, including six Indians, from a Panama-flagged bulk carrier attacked in the Gulf of Oman.",
+        "title": ": S3 · Conflict · Bandar-e-Jask, Hormozgan Province, Iran · 1h ago. Initial reports of explosions in Bandar-e-Jask, Hormozgan Province, southern Iran. Details are unconfirmed.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Three Oil Tankers Attacked Off Iraq's Basra Port",
+        "title": ": S3 · Conflict · Sanaa, Yemen · 1h ago. At least two explosions were heard in Sanaa, Yemen's Houthi stronghold, with Saudi one-way attack drones reported flying over the governorate.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
