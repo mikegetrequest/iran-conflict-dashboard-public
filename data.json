@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-24 02:37",
+  "updated_at_gst": "2026-12-24 06:57",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,9 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
-        "published": "Wed, 23 Dec 2026 20:42:49 +0000",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
-      },
-      {
-        "title": "Six killed in South Africa by lightning strike during football match",
-        "published": "Wed, 23 Dec 2026 19:19:48 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss"
+        "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+        "published": "Thu, 24 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +38,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosions Reported in Bandar-e-Jask, Iran",
+        "title": "Reported: Saudi-Led Coalition Intercepts Houthi Missile",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Bandar-e-Jask, Hormozgan Province, Iran · 1h ago. Initial reports of explosions in Bandar-e-Jask, Hormozgan Province, southern Iran. Details are unconfirmed.",
+        "title": ": S3 · Conflict · Eastern Saudi Arabia · 7m ago. The coalition destroyed a ballistic missile fired toward oil-rich eastern Saudi Arabia; Houthis claimed several attacks on the kingdom.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa, Yemen · 1h ago. At least two explosions were heard in Sanaa, Yemen's Houthi stronghold, with Saudi one-way attack drones reported flying over the governorate.",
+        "title": "Ansarallah Claims Attacks on Saudi Targets",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
