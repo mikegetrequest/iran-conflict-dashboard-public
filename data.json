@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-25 05:57",
+  "updated_at_gst": "2026-12-25 12:26",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -14,13 +14,7 @@
   },
   "live_api_events": [],
   "headlines": {
-    "aljazeera": [
-      {
-        "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-        "published": "Fri, 25 Dec 2026 00:00:00 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-      }
-    ],
+    "aljazeera": [],
     "monitor_the_situation": [
       {
         "title": ": strikes, clashes, warnings, diplomatic developments, sanctions, and humanitarian emergencies.",
@@ -38,17 +32,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Claims 14 Tankers Hit Mines Near Strait of Hormuz",
+        "title": "Israeli Air Force Kills 3 Hamas Militants in Central Gaza",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 1h ago. Iran reports 14 tankers struck mines in two days near the Strait of Hormuz; the US disputes the claims as false.",
+        "title": "Yemeni Army Repels Houthi Attacks in Taiz",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Yemeni Missile and Drone Attack Disrupts Riyadh Airspace",
+        "title": ": S3 · Conflict · Taiz, Yemen · 2h ago. Yemeni army says it repelled Houthi attacks in Taiz, with warplanes targeting Houthi reinforcements on several fronts in the city.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
