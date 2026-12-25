@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-25 19:52",
+  "updated_at_gst": "2026-12-26 00:57",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-        "published": "Fri, 25 Dec 2026 12:05:27 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss"
+        "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+        "published": "Fri, 25 Dec 2026 20:18:38 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
       },
       {
-        "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-        "published": "Fri, 25 Dec 2026 10:37:24 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
-      },
-      {
-        "title": "Israel finds its military most likely killed captive soldier in Gaza",
-        "published": "Fri, 25 Dec 2026 09:54:06 +0000",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
+        "title": "Finland says it likely shot down an armed Russian cruise missile",
+        "published": "Fri, 25 Dec 2026 15:10:00 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Yemeni Forces Target Jeddah Port After Saudi Strikes on Ras Isa",
+        "title": "Kataib Hezbollah Claims Attack on US Base in Kuwait",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Jeddah, Saudi Arabia · 1m ago. Yemeni forces reportedly target Jeddah port following Saudi airstrikes on Ras Isa port that killed one and wounded 10 in Hodeidah.",
+        "title": ": S3 · Conflict · Kuwait · 8m ago. Iran-backed group says it struck a US base in Kuwait citing 'aggression against Iraq'; Iraqi PM had ordered the group to disband.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IRGC Navy Warns Tankers in Strait of Hormuz Before Strikes",
+        "title": ": S3 · Conflict · Strait of Hormuz · 8m ago. Iran's IRGC reports two additional tankers caught fire this afternoon, bringing today's total to six tankers hit (four by IRGC, two by Iranian Navy) in the Strait of Hormuz.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
