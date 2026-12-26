@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-26 22:30",
+  "updated_at_gst": "2026-12-27 02:15",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-        "published": "Sat, 26 Dec 2026 17:54:47 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss"
+        "title": "Halal butchery in France faces online Islamophobic attacks",
+        "published": "Sat, 26 Dec 2026 21:44:53 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
       },
       {
-        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-        "published": "Sat, 26 Dec 2026 15:05:29 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss"
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "published": "Sat, 26 Dec 2026 18:44:12 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
       },
       {
-        "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-        "published": "Sat, 26 Dec 2026 13:13:59 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss"
+        "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+        "published": "Sat, 26 Dec 2026 16:55:29 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
       },
       {
-        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-        "published": "Sat, 26 Dec 2026 12:38:46 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
+        "title": "Hezbollah supporters block Beirut airport road as protests resume",
+        "published": "Sat, 26 Dec 2026 15:42:01 +0000",
+        "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Western Wall Rabbi Attacked With Pepper Spray in Jerusalem",
+        "title": "Airstrike in Gaza Kills Hamas Judea and Samaria Staff Head",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Jerusalem, Israel · 52m ago. Rabbi Shmuel Rabinowitz, the rabbi of the Western Wall, was attacked with pepper spray on Friday evening in Jerusalem, according to KAN News.",
+        "title": ": S3 · Conflict · Gaza Strip, Palestine · 59m ago. Hamas confirms the head of its Judea and Samaria staff was killed in an Israeli airstrike in Gaza.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Attacks Kill 7 Palestinians Across Gaza",
+        "title": ": S3 · Conflict · Sanaa, Yemen · 1h ago. At least two explosions were heard in Sanaa, the Houthi-controlled Yemeni capital, after one-way attack drones were detected overhead, reportedly from Saudi-aligned forces.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
