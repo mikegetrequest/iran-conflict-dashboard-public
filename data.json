@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-26 17:51",
+  "updated_at_gst": "2026-12-26 22:30",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,6 +16,16 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+        "published": "Sat, 26 Dec 2026 17:54:47 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss"
+      },
+      {
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "published": "Sat, 26 Dec 2026 15:05:29 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss"
+      },
+      {
         "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
         "published": "Sat, 26 Dec 2026 13:13:59 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss"
@@ -24,16 +34,6 @@
         "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
         "published": "Sat, 26 Dec 2026 12:38:46 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
-      },
-      {
-        "title": "Chad says 56 soldiers killed in Boko Haram attack",
-        "published": "Sat, 26 Dec 2026 09:08:28 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss"
-      },
-      {
-        "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-        "published": "Sat, 26 Dec 2026 07:22:36 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Attacks Kill At Least Four Palestinians in Gaza",
+        "title": "Western Wall Rabbi Attacked With Pepper Spray in Jerusalem",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 10m ago. The report says a girl was also wounded. The cumulative number killed in Israeli attacks across Gaza since last year's ceasefire has exceeded 1,830.",
+        "title": ": S3 · Conflict · Jerusalem, Israel · 52m ago. Rabbi Shmuel Rabinowitz, the rabbi of the Western Wall, was attacked with pepper spray on Friday evening in Jerusalem, according to KAN News.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Strike on School in Yemen's Taiz Kills 7",
+        "title": "Israeli Attacks Kill 7 Palestinians Across Gaza",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
