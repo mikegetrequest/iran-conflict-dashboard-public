@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-26 04:49",
+  "updated_at_gst": "2026-12-26 10:50",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-        "published": "Fri, 25 Dec 2026 20:12:52 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+        "title": "War and inflation define uncertain future prospects for Iranians",
+        "published": "Sat, 26 Dec 2026 06:26:45 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
       },
       {
-        "title": "Israeli strikes leave widespread destruction across Gaza",
-        "published": "Fri, 25 Dec 2026 19:15:44 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss"
+        "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+        "published": "Sat, 26 Dec 2026 06:09:11 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
       },
       {
-        "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-        "published": "Fri, 25 Dec 2026 18:45:31 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
+        "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+        "published": "Sat, 26 Dec 2026 05:01:44 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss"
       },
       {
-        "title": "How is Iran exporting oil despite the US naval blockade?",
-        "published": "Fri, 25 Dec 2026 18:18:20 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+        "published": "Sat, 26 Dec 2026 01:27:27 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss"
       },
       {
-        "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-        "published": "Fri, 25 Dec 2026 17:51:58 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+        "title": "Iranians mark Christmas amid war and economic hardship",
+        "published": "Sat, 26 Dec 2026 01:01:03 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 9m ago. Iran's Islamic Revolutionary Guard Corps reports that four oil tankers struck mines and caught fire on Friday, escalating tensions in the strategic strait.",
+        "title": "Houthis Report Airstrikes on 2 Red Sea Ports in Yemen",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosions Reported in Bandar-e-Jask, Iran",
+        "title": ": S3 · Conflict · Red Sea ports, Yemen · 30m ago. Houthi-run broadcaster attributes the strikes to Saudi Arabia; no casualty or damage details provided.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Bandar-e-Jask, Hormozgan Province, Iran · 2h ago. Initial reports of explosions in Bandar-e-Jask, Hormozgan Province, a key ASCM launch area toward the Strait of Hormuz. Details unconfirmed.",
+        "title": ": S3 · Conflict · Strait of Hormuz · 6h ago. Iran's Islamic Revolutionary Guard Corps reports that four oil tankers struck mines and caught fire on Friday, escalating tensions in the strategic strait.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
