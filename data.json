@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-27 02:15",
+  "updated_at_gst": "2026-12-27 05:43",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,6 +16,21 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Arab bus driver attacked by group of yeshiva Jews",
+        "published": "Sun, 27 Dec 2026 00:12:17 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      },
+      {
+        "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+        "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+      },
+      {
+        "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+        "published": "Sat, 26 Dec 2026 23:26:07 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss"
+      },
+      {
         "title": "Halal butchery in France faces online Islamophobic attacks",
         "published": "Sat, 26 Dec 2026 21:44:53 +0000",
         "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
@@ -24,16 +39,6 @@
         "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
         "published": "Sat, 26 Dec 2026 18:44:12 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-      },
-      {
-        "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-        "published": "Sat, 26 Dec 2026 16:55:29 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
-      },
-      {
-        "title": "Hezbollah supporters block Beirut airport road as protests resume",
-        "published": "Sat, 26 Dec 2026 15:42:01 +0000",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Airstrike in Gaza Kills Hamas Judea and Samaria Staff Head",
+        "title": "Houthi Cruise Missile and Drone Attack Targets Riyadh",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 59m ago. Hamas confirms the head of its Judea and Samaria staff was killed in an Israeli airstrike in Gaza.",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 19m ago. Airspace disruptions over Riyadh due to an ongoing Houthi cruise missile and drone attack on the region.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sanaa, Yemen · 1h ago. At least two explosions were heard in Sanaa, the Houthi-controlled Yemeni capital, after one-way attack drones were detected overhead, reportedly from Saudi-aligned forces.",
+        "title": ": S3 · Conflict · Sana'a, Yemen · 2h ago. Iranian state media reports Saudi fighter jets struck the Presidential Palace in Al-Tahrir district, Sana'a, Yemen.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
