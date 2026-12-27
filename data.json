@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-27 05:43",
+  "updated_at_gst": "2026-12-27 11:54",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,12 +16,27 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Israel releases footage of deadly airstrike in southern Syria",
+        "published": "Sun, 27 Dec 2026 04:11:01 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+      },
+      {
+        "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+        "published": "Sun, 27 Dec 2026 03:11:59 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+      },
+      {
+        "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+        "published": "Sun, 27 Dec 2026 01:53:44 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
+      },
+      {
         "title": "Arab bus driver attacked by group of yeshiva Jews",
         "published": "Sun, 27 Dec 2026 00:12:17 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
       },
       {
-        "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+        "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
         "published": "Sun, 27 Dec 2026 00:00:00 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
       },
@@ -29,16 +44,6 @@
         "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
         "published": "Sat, 26 Dec 2026 23:26:07 +0000",
         "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss"
-      },
-      {
-        "title": "Halal butchery in France faces online Islamophobic attacks",
-        "published": "Sat, 26 Dec 2026 21:44:53 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
-      },
-      {
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-        "published": "Sat, 26 Dec 2026 18:44:12 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +63,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Cruise Missile and Drone Attack Targets Riyadh",
+        "title": ": S3 · Conflict · Persian Gulf · 5h ago. Heavy GPS jamming and spoofing reported across UAE, Saudi Arabia, Qatar, and the Persian Gulf, causing commercial planes to enter holding patterns.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 19m ago. Airspace disruptions over Riyadh due to an ongoing Houthi cruise missile and drone attack on the region.",
+        "title": "Houthi Cruise Missile and Drone Attack Targets Riyadh",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Sana'a, Yemen · 2h ago. Iranian state media reports Saudi fighter jets struck the Presidential Palace in Al-Tahrir district, Sana'a, Yemen.",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 6h ago. Airspace disruptions over Riyadh due to an ongoing Houthi cruise missile and drone attack on the region.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
