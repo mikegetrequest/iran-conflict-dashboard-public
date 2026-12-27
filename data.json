@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-27 18:55",
+  "updated_at_gst": "2026-12-27 23:15",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-        "published": "Sun, 27 Dec 2026 13:07:15 +0000",
-        "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+        "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+        "published": "Sun, 27 Dec 2026 18:04:36 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
       },
       {
-        "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-        "published": "Sun, 27 Dec 2026 12:13:07 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss"
+        "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+        "published": "Sun, 27 Dec 2026 16:17:30 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
       },
       {
-        "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-        "published": "Sun, 27 Dec 2026 11:34:26 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss"
-      },
-      {
-        "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-        "published": "Sun, 27 Dec 2026 11:24:35 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
-      },
-      {
-        "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-        "published": "Sun, 27 Dec 2026 11:11:06 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss"
+        "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+        "published": "Sun, 27 Dec 2026 15:06:02 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Fire Kills 4 More Palestinians in Gaza Amid Ceasefire Violations",
+        "title": "Houthis Say 18 Killed in Strike on Taiz",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 35m ago. Israeli forces killed four Palestinians and demolished structures in northern Gaza, continuing violations of the ceasefire.",
+        "title": "Israeli Fire Kills 5 Palestinians in Gaza Amid Ceasefire Violations",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Munition Strikes Transformer at Jeddah Power Station",
+        "title": ": S3 · Conflict · Gaza Strip, Palestine · 14m ago. Israeli forces killed five Palestinians in Gaza and demolished structures in the north, continuing ceasefire violations.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
