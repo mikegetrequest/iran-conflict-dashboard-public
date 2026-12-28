@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-28 03:00",
+  "updated_at_gst": "2026-12-28 06:59",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
+        "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+        "published": "Mon, 28 Dec 2026 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+      },
+      {
         "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
         "published": "Sun, 27 Dec 2026 22:41:07 +0000",
         "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
-      },
-      {
-        "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-        "published": "Sun, 27 Dec 2026 17:54:48 +0000",
-        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss"
-      },
-      {
-        "title": "Russian attacks kill at least 13 across Ukraine",
-        "published": "Sun, 27 Dec 2026 16:30:35 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 50m ago. Planes over Riyadh are in a holding pattern for at least an hour amid reported attacks by Yemen's Ansarallah on the Saudi capital.",
+        "title": "Ansarallah Strikes PLC Positions in Taiz as Saudi Air Force Provides Support",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Beirut, Lebanon · 57m ago. An explosion was reportedly heard in Beirut, the Lebanese capital, according to a single unverified source. No details on cause or casualties yet.",
+        "title": "Unconfirmed report: ATGM Strike Kills Yemeni General in Lahj",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Grenade Attack During Hezbollah Protests Injures 8 in Beirut",
+        "title": "Saudi Airstrikes Hit Houthi Forces Near Taiz",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
