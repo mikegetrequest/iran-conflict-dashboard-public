@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-28 14:54",
+  "updated_at_gst": "2026-12-29 01:14",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-        "published": "Mon, 28 Dec 2026 10:29:32 +0000",
-        "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss"
+        "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+        "published": "Mon, 28 Dec 2026 20:28:00 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
       },
       {
-        "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-        "published": "Mon, 28 Dec 2026 09:50:18 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss"
+        "title": "Experts say US strike on Cuba violates domestic and international law",
+        "published": "Mon, 28 Dec 2026 20:02:11 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
       },
       {
-        "title": "Smoke rises and explosions heard above Cuba after US strikes",
-        "published": "Mon, 28 Dec 2026 08:35:44 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+        "title": "Damage and destruction at Cuban site after US strikes",
+        "published": "Mon, 28 Dec 2026 18:20:01 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
       },
       {
-        "title": "US strikes Cuba live: Trump announces Havana port attacks",
-        "published": "Mon, 28 Dec 2026 07:15:58 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "published": "Mon, 28 Dec 2026 17:12:17 +0000",
+        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss"
       },
       {
-        "title": "Israeli air strike interrupts live report in eastern Lebanon",
-        "published": "Mon, 28 Dec 2026 07:12:14 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+        "title": "US Congress reacts to Trump’s military attack on Cuba",
+        "published": "Mon, 28 Dec 2026 16:39:37 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "IDF Kills Three Hamas, PIJ Militants in Gaza Strikes",
+        "title": ": S3 · Conflict · Aden, Yemen · 2h ago. Local sources report continuous explosions in Aden and earlier violent blasts in Sanaa, likely from Saudi-led strikes on Houthi targets.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Gaza Strip, Palestine · 2h ago. The Israeli military killed three terrorists from Hamas's military wing and Palestinian Islamic Jihad in a series of weekend strikes in Gaza.",
+        "title": ": S3 · Conflict · Sanaa, Yemen · 2h ago. Multiple violent explosions reported in Sanaa, the Houthi-controlled Yemeni capital; likely Saudi-led airstrikes on Houthi positions, though unconfirmed.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Air Strike Hits Building in Nabi Sheet, Eastern Lebanon",
+        "title": "Israeli Strikes Kill Nurse in Gaza as Toll Reaches 75,000",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
