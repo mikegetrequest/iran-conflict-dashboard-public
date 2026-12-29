@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-29 15:47",
+  "updated_at_gst": "2026-12-29 23:18",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,34 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-        "published": "Tue, 29 Dec 2026 11:23:03 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+        "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+        "published": "Tue, 29 Dec 2026 18:01:22 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
       },
       {
-        "title": "The Cuba attack: A desperate attempt to distract",
-        "published": "Tue, 29 Dec 2026 10:53:42 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss"
+        "title": "Russian attack on Ukraine kills three people",
+        "published": "Tue, 29 Dec 2026 16:44:59 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
       },
       {
-        "title": "Cubans describe shrapnel falling on homes during US attack",
-        "published": "Tue, 29 Dec 2026 10:18:34 +0000",
-        "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss"
+        "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+        "published": "Tue, 29 Dec 2026 15:32:13 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
       },
       {
-        "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-        "published": "Tue, 29 Dec 2026 09:43:25 +0000",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss"
-      },
-      {
-        "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-        "published": "Tue, 29 Dec 2026 07:05:12 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
-      },
-      {
-        "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-        "published": "Tue, 29 Dec 2026 06:31:25 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss"
+        "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+        "published": "Tue, 29 Dec 2026 14:41:51 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -63,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S4 · Conflict · Strait of Hormuz · 8h ago. US asserts naval blockade of the Strait of Hormuz amid rising tensions with Iran, leaving 53 oil tankers stranded.",
+        "title": ": S4 · Conflict · Strait of Hormuz · 16h ago. US asserts naval blockade of the Strait of Hormuz amid rising tensions with Iran, leaving 53 oil tankers stranded.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Army Kills Girl, Demolishes Buildings in Gaza",
+        "title": "Israeli Air Force Kills Hamas Operatives in Northern Gaza",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Jabalia, Gaza Strip, Palestine · 4h ago. Israeli forces killed a 10-year-old Palestinian girl and demolished homes east of Jabalia, violating the ceasefire agreement.",
+        "title": ": S3 · Conflict · Northern Gaza Strip, Palestine · 3h ago. IDF says weekend strikes in northern Gaza killed several Hamas militants, including a Nukhba deputy and a company deputy commander, plus others in recent weeks.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
