@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-30 11:26",
+  "updated_at_gst": "2026-12-30 19:23",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-        "published": "Wed, 30 Dec 2026 05:30:00 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+        "published": "Wed, 30 Dec 2026 12:18:53 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
       },
       {
-        "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-        "published": "Wed, 30 Dec 2026 02:59:33 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+        "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+        "published": "Wed, 30 Dec 2026 11:51:06 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
+      },
+      {
+        "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+        "published": "Wed, 30 Dec 2026 11:28:25 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Strait of Hormuz · 16m ago. Iran's Revolutionary Guard Navy reports two tankers caught fire in the Strait of Hormuz, one near Oman's Musandam Peninsula and another in the western waterway.",
+        "title": ": S3 · Conflict · Najran and Jazan Provinces, Saudi Arabia · 1m ago. The Saudi National Early Warning Platform issued alerts in Najran and Jazan provinces, indicating a potential incoming attack.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Offers Crude Oil Certificates to Citizens Amid Blockade",
+        "title": "Israeli Drone Strike Hits Weapons Bus Near Tripoli",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Economic · Iran · 2h ago. Iran turns to citizens for funding as a US naval blockade halts oil exports, offering investment in crude oil certificates amid soaring inflation and economic strain.",
+        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 1h ago. Missile/drone launches from Yemen cause airspace disruption over Riyadh, Saudi Arabia.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
