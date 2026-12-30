@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-30 19:23",
+  "updated_at_gst": "2026-12-31 01:30",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-        "published": "Wed, 30 Dec 2026 12:18:53 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
+        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+        "published": "Wed, 30 Dec 2026 21:02:50 +0000",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
       },
       {
-        "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-        "published": "Wed, 30 Dec 2026 11:51:06 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
+        "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+        "published": "Wed, 30 Dec 2026 20:55:39 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
       },
       {
-        "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-        "published": "Wed, 30 Dec 2026 11:28:25 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "published": "Wed, 30 Dec 2026 20:40:36 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+      },
+      {
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "published": "Wed, 30 Dec 2026 19:32:35 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Najran and Jazan Provinces, Saudi Arabia · 1m ago. The Saudi National Early Warning Platform issued alerts in Najran and Jazan provinces, indicating a potential incoming attack.",
+        "title": "Israeli Army Clashes With Local Groups in Syria's Deraa Countryside",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Drone Strike Hits Weapons Bus Near Tripoli",
+        "title": "Clashes erupted between Israeli forces and local groups in rural Deraa, Syria, while Israeli aircraft entered Syrian airspace.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 1h ago. Missile/drone launches from Yemen cause airspace disruption over Riyadh, Saudi Arabia.",
+        "title": "Houthi Munition Strikes Al-Mawsim in Jazan Province",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
