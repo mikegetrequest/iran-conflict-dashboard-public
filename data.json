@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-29 23:18",
+  "updated_at_gst": "2026-12-30 04:51",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,24 +16,24 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-        "published": "Tue, 29 Dec 2026 18:01:22 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+        "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+        "published": "Tue, 29 Dec 2026 23:44:52 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
       },
       {
-        "title": "Russian attack on Ukraine kills three people",
-        "published": "Tue, 29 Dec 2026 16:44:59 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+        "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+        "published": "Tue, 29 Dec 2026 23:24:49 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
       },
       {
-        "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-        "published": "Tue, 29 Dec 2026 15:32:13 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
+        "title": "MSF suspends South Sudan clinics after staff attacks",
+        "published": "Tue, 29 Dec 2026 20:01:23 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
       },
       {
-        "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-        "published": "Tue, 29 Dec 2026 14:41:51 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss"
+        "title": "Israel joining UNICEF board despite killing over 20,000 children",
+        "published": "Tue, 29 Dec 2026 19:13:28 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -53,17 +53,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S4 · Conflict · Strait of Hormuz · 16h ago. US asserts naval blockade of the Strait of Hormuz amid rising tensions with Iran, leaving 53 oil tankers stranded.",
+        "title": ": S4 · Conflict · Strait of Hormuz · 21h ago. US asserts naval blockade of the Strait of Hormuz amid rising tensions with Iran, leaving 53 oil tankers stranded.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Air Force Kills Hamas Operatives in Northern Gaza",
+        "title": "Houthis Claim Attacks on Saudi Energy Facilities",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Northern Gaza Strip, Palestine · 3h ago. IDF says weekend strikes in northern Gaza killed several Hamas militants, including a Nukhba deputy and a company deputy commander, plus others in recent weeks.",
+        "title": ": S3 · Conflict · Saudi Arabia · 1h ago. Yemen's Houthi group says it attacked energy facilities across Saudi Arabia, according to Reuters. No impact details provided.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
