@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-31 12:42",
+  "updated_at_gst": "2026-12-31 20:50",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-        "published": "Thu, 31 Dec 2026 08:06:57 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss"
+        "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+        "published": "Thu, 31 Dec 2026 16:12:15 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
       },
       {
-        "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-        "published": "Thu, 31 Dec 2026 06:48:30 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss"
+        "title": "Palestinian-American detained by Israel on hunger strike, says family",
+        "published": "Thu, 31 Dec 2026 15:44:30 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+      },
+      {
+        "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+        "published": "Thu, 31 Dec 2026 13:42:20 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+      },
+      {
+        "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+        "published": "Thu, 31 Dec 2026 12:59:41 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss"
+      },
+      {
+        "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+        "published": "Thu, 31 Dec 2026 12:12:55 +0000",
+        "link": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Airstrike, Gunfire Injure Four Palestinians in Gaza City",
+        "title": "Houthi Attack Kills Two in Taiz, Yemeni Parties Demand UN Action",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Two are in critical condition after a helicopter strike on a house in Al-Shati camp, a medical source said, in fresh ceasefire violations.",
+        "title": "A political bloc says a Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47, prompting calls for UN intervention.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran Strikes Oil Tankers in Strait of Hormuz",
+        "title": "Bomb Shelters Open in Central Israel Cities",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
