@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-31 20:50",
+  "updated_at_gst": "2027-01-01 02:22",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,29 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-        "published": "Thu, 31 Dec 2026 16:12:15 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "published": "Thu, 31 Dec 2026 21:17:56 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
       },
       {
-        "title": "Palestinian-American detained by Israel on hunger strike, says family",
-        "published": "Thu, 31 Dec 2026 15:44:30 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+        "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+        "published": "Thu, 31 Dec 2026 19:25:01 +0000",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
       },
       {
-        "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-        "published": "Thu, 31 Dec 2026 13:42:20 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
-      },
-      {
-        "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-        "published": "Thu, 31 Dec 2026 12:59:41 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss"
-      },
-      {
-        "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-        "published": "Thu, 31 Dec 2026 12:12:55 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss"
+        "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+        "published": "Thu, 31 Dec 2026 18:13:52 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -58,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Houthi Attack Kills Two in Taiz, Yemeni Parties Demand UN Action",
+        "title": "Large-Scale Internet Disruption and GPS Jamming Across Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "A political bloc says a Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47, prompting calls for UN intervention.",
+        "title": "Widespread internet outages and GPS jamming reported nationwide in Iran, affecting communications and navigation.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Bomb Shelters Open in Central Israel Cities",
+        "title": "Israeli Strikes Kill Palestinian Woman, Child in Gaza",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
