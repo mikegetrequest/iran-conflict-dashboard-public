@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2026-12-31 05:50",
+  "updated_at_gst": "2026-12-31 12:42",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,34 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-        "published": "Thu, 31 Dec 2026 00:40:46 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+        "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+        "published": "Thu, 31 Dec 2026 08:06:57 +0000",
+        "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss"
       },
       {
-        "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-        "published": "Wed, 30 Dec 2026 23:29:19 +0000",
-        "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss"
-      },
-      {
-        "title": "How are Cubans reacting to the US attack on Havana?",
-        "published": "Wed, 30 Dec 2026 22:42:02 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-      },
-      {
-        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-        "published": "Wed, 30 Dec 2026 21:02:50 +0000",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
-      },
-      {
-        "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-        "published": "Wed, 30 Dec 2026 20:55:39 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
-      },
-      {
-        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-        "published": "Wed, 30 Dec 2026 20:40:36 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+        "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+        "published": "Thu, 31 Dec 2026 06:48:30 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -63,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Intercepts Houthi Missile Over Riyadh",
+        "title": "Israeli Airstrike, Gunfire Injure Four Palestinians in Gaza City",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Additional tankers are ablaze after striking mines in the Strait of Hormuz, as President Trump prepares to meet his team on Iran combat options.",
+        "title": "Two are in critical condition after a helicopter strike on a house in Al-Shati camp, a medical source said, in fresh ceasefire violations.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": ": S3 · Conflict · Riyadh, Saudi Arabia · 2h ago. Authorities in Riyadh issued an all-clear after urging residents to seek shelter, indicating a possible incoming attack threat has passed.",
+        "title": "Iran Strikes Oil Tankers in Strait of Hormuz",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
