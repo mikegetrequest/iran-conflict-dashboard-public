@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2027-01-01 02:22",
+  "updated_at_gst": "2027-01-01 06:56",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-        "published": "Thu, 31 Dec 2026 21:17:56 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
+        "title": "Betting on the Cuba strike: What we know",
+        "published": "Fri, 01 Jan 2027 00:58:06 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
       },
       {
-        "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-        "published": "Thu, 31 Dec 2026 19:25:01 +0000",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
-      },
-      {
-        "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-        "published": "Thu, 31 Dec 2026 18:13:52 +0000",
-        "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
+        "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+        "published": "Thu, 31 Dec 2026 20:34:16 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Large-Scale Internet Disruption and GPS Jamming Across Iran",
+        "title": "Saudi-Led Coalition Intercepts Houthi Missile, Drones, Bomb Boat in Red Sea",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Widespread internet outages and GPS jamming reported nationwide in Iran, affecting communications and navigation.",
+        "title": "The Saudi-led coalition intercepted a Houthi missile, drones, and a bomb-laden boat in the Red Sea, preventing an attack.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Strikes Kill Palestinian Woman, Child in Gaza",
+        "title": "Explosion Heard in Bandar-e-Jask, Southern Iran",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
