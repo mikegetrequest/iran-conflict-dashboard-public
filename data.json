@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2027-01-01 14:30",
+  "updated_at_gst": "2027-01-01 22:37",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,19 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "From Havana: Cuba on edge amid fears of another US attack",
-        "published": "Fri, 01 Jan 2027 08:12:45 +0000",
-        "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss"
+        "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+        "published": "Fri, 01 Jan 2027 17:06:40 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
       },
       {
-        "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-        "published": "Fri, 01 Jan 2027 06:48:22 +0000",
-        "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
+        "title": "Cuba’s Castro makes first address since US attack",
+        "published": "Fri, 01 Jan 2027 15:30:23 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
+      },
+      {
+        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+        "published": "Fri, 01 Jan 2027 14:47:35 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +48,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Iran's Islamic Revolutionary Guard Corps reports two additional oil tankers struck in the eastern Strait of Hormuz, escalating maritime tensions in the strategic waterway.",
+        "title": "Army reports a counterattack in Mashraa and Hadnan after the alleged shelling, escalating fighting in mountains overlooking Taiz.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "US Airstrikes Reported on Bandar Abbas Port, Iran",
+        "title": "Israeli Air Force Strikes Hamas and PIJ Targets in Gaza",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Unconfirmed reports of U.S. airstrikes on the port and airbase at Bandar Abbas, southern Iran. No impact details yet.",
+        "title": "The Israeli Air Force conducted strikes across several areas in the Gaza Strip, killing five militants from Hamas and the Palestinian Islamic Jihad, including a sniper who participated in the October 7 attack.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
