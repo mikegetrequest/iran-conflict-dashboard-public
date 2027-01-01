@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2027-01-01 06:56",
+  "updated_at_gst": "2027-01-01 14:30",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,14 +16,14 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Betting on the Cuba strike: What we know",
-        "published": "Fri, 01 Jan 2027 00:58:06 +0000",
-        "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+        "title": "From Havana: Cuba on edge amid fears of another US attack",
+        "published": "Fri, 01 Jan 2027 08:12:45 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss"
       },
       {
-        "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-        "published": "Thu, 31 Dec 2026 20:34:16 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+        "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+        "published": "Fri, 01 Jan 2027 06:48:22 +0000",
+        "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -43,17 +43,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Saudi-Led Coalition Intercepts Houthi Missile, Drones, Bomb Boat in Red Sea",
+        "title": "Iran's Islamic Revolutionary Guard Corps reports two additional oil tankers struck in the eastern Strait of Hormuz, escalating maritime tensions in the strategic waterway.",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "The Saudi-led coalition intercepted a Houthi missile, drones, and a bomb-laden boat in the Red Sea, preventing an attack.",
+        "title": "US Airstrikes Reported on Bandar Abbas Port, Iran",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Explosion Heard in Bandar-e-Jask, Southern Iran",
+        "title": "Unconfirmed reports of U.S. airstrikes on the port and airbase at Bandar Abbas, southern Iran. No impact details yet.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
