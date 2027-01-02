@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2027-01-01 22:37",
+  "updated_at_gst": "2027-01-02 04:20",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,19 +16,29 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-        "published": "Fri, 01 Jan 2027 17:06:40 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+        "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+        "published": "Sat, 02 Jan 2027 00:00:00 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
       },
       {
-        "title": "Cuba’s Castro makes first address since US attack",
-        "published": "Fri, 01 Jan 2027 15:30:23 +0000",
-        "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
+        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+        "published": "Fri, 01 Jan 2027 23:37:25 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
       },
       {
-        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-        "published": "Fri, 01 Jan 2027 14:47:35 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss"
+        "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+        "published": "Fri, 01 Jan 2027 23:14:56 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+      },
+      {
+        "title": "Did Iran supply Cuba with drones? What we know about US claims",
+        "published": "Fri, 01 Jan 2027 22:32:50 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+      },
+      {
+        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+        "published": "Fri, 01 Jan 2027 19:23:44 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -48,17 +58,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Army reports a counterattack in Mashraa and Hadnan after the alleged shelling, escalating fighting in mountains overlooking Taiz.",
+        "title": "US and Israel Launch Large-Scale Attacks Across Iran",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Israeli Air Force Strikes Hamas and PIJ Targets in Gaza",
+        "title": "A new wave of US/Israeli strikes has begun across Iran, including seven airstrikes on Tehran's Mehrabad Airport.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "The Israeli Air Force conducted strikes across several areas in the Gaza Strip, killing five militants from Hamas and the Palestinian Islamic Jihad, including a sniper who participated in the October 7 attack.",
+        "title": "US and Israeli Airstrikes Hit Tehran and Qom",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
