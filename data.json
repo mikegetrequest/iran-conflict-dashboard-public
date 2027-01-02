@@ -1,5 +1,5 @@
 {
-  "updated_at_gst": "2027-01-02 10:51",
+  "updated_at_gst": "2027-01-02 18:08",
   "status": {
     "dxb_dwc": "Suspended until further notice (verify on official advisory)",
     "uae_posture": "High-alert diplomatic/security posture",
@@ -16,34 +16,34 @@
   "headlines": {
     "aljazeera": [
       {
-        "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-        "published": "Sat, 02 Jan 2027 06:01:19 +0000",
-        "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
+        "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+        "published": "Sat, 02 Jan 2027 14:03:11 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss"
       },
       {
-        "title": "Why did Trump attack Iran now?",
-        "published": "Sat, 02 Jan 2027 05:47:36 +0000",
-        "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss"
+        "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+        "published": "Sat, 02 Jan 2027 13:24:32 +0000",
+        "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss"
       },
       {
-        "title": "US and Israel attack Iran again: What we know so far",
-        "published": "Sat, 02 Jan 2027 04:35:53 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
+        "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+        "published": "Sat, 02 Jan 2027 12:08:01 +0000",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss"
       },
       {
-        "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-        "published": "Sat, 02 Jan 2027 03:52:07 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+        "title": "Iran’s top security official vows retaliation",
+        "published": "Sat, 02 Jan 2027 11:38:43 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
       },
       {
-        "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-        "published": "Sat, 02 Jan 2027 01:30:16 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+        "title": "As US, Israel resume strikes on Iran, what happens next?",
+        "published": "Sat, 02 Jan 2027 10:00:45 +0000",
+        "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
       },
       {
-        "title": "Trump says US and Israel have resumed strikes on Iran",
-        "published": "Fri, 01 Jan 2027 23:42:40 +0000",
-        "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+        "published": "Sat, 02 Jan 2027 09:43:48 +0000",
+        "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss"
       }
     ],
     "monitor_the_situation": [
@@ -63,17 +63,17 @@
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "US and Israeli Airstrikes Hit Tehran",
+        "title": "Strike on Mojtaba Khamenei in Mashhad Likely Successful",
         "published": "line-4",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "New US/Israeli airstrikes target Tehran; Iranian air defenses are active in response.",
+        "title": "Israeli media report the attempted assassination strike against Mojtaba Khamenei in Mashhad was likely successful.",
         "published": "line-5",
         "link": "https://monitor-the-situation.com/middle-east"
       },
       {
-        "title": "Airstrikes Reported on Tehran, Qeshm Island, Ahvaz",
+        "title": "Saudi Civil Defense reports 12 killed and 13 injured by debris from intercepted missiles in Riyadh.",
         "published": "line-6",
         "link": "https://monitor-the-situation.com/middle-east"
       }
